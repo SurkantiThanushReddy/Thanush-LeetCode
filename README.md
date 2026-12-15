@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0415-add-strings) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2390-removing-stars-from-a-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Array
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2561-rearranging-fruits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2561-rearranging-fruits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
