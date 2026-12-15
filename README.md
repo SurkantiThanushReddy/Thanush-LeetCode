@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2409-count-days-spent-together) |
+| [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 ## Stack
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0415-add-strings) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2390-removing-stars-from-a-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Array
 |  |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2561-rearranging-fruits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2561-rearranging-fruits) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Binary Search
 |  |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0014-longest-common-prefix) |
 | [0648-replace-words](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0648-replace-words) |
+| [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 ## Sorting
 |  |
 | ------- |
