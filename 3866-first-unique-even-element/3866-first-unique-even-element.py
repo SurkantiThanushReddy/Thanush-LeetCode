@@ -6,9 +6,5 @@ class Solution:
         res=[]
         for key,value in hm.items():
             if key%2==0 and value==1:
-                res.append(key)
-        if len(res)==0:
-            return -1
-        else:
-            return res[0]
-                
+                return key
+        return -1
