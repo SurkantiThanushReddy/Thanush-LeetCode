@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 ## Stack
 |  |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0881-boats-to-save-people) |
 | [2561-rearranging-fruits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2561-rearranging-fruits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2561-rearranging-fruits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2561-rearranging-fruits) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3597-partition-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3866-first-unique-even-element](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3866-first-unique-even-element) |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2561-rearranging-fruits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2561-rearranging-fruits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [4055-count-shadow-pairs-ii](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/4055-count-shadow-pairs-ii) |
 ## String Matching
@@ -389,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0767-reorganize-string) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1704-determine-if-string-halves-are-alike) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3866-first-unique-even-element](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3866-first-unique-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
