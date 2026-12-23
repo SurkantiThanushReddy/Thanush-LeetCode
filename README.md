@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0648-replace-words](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0648-replace-words) |
 | [0709-to-lower-case](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0767-reorganize-string) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0648-replace-words) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0454-4sum-ii) |
 | [0525-contiguous-array](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0648-replace-words) |
 | [0767-reorganize-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0767-reorganize-string) |
