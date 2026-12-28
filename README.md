@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0415-add-strings) |
+| [2028-find-missing-observations](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2028-find-missing-observations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2390-removing-stars-from-a-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [2028-find-missing-observations](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2028-find-missing-observations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0415-add-strings](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/0415-add-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2028-find-missing-observations](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2028-find-missing-observations) |
 | [2409-count-days-spent-together](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/SurkantiThanushReddy/Thanush-LeetCode/tree/master/3870-count-commas-in-range) |
